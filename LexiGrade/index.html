@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LexiGrade — American English Vocabulary for Pre-K to Grade 12</title>
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --card: #FFFFFF;
+      --border: #EAE4D9;
+      --text: #1F2430;
+      --muted: #555C68;
+      --brand: #435EE8;
+      --brand-tint: #EEF2FF;
+      --green: #15734B;
+      --green-tint: #ECFDF5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 40px 20px 64px; }
+    .hero {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 28px;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--brand-tint);
+      color: var(--brand);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 12px; font-size: 2.2rem; line-height: 1.2; }
+    .lead { margin: 0 auto 24px; max-width: 580px; color: var(--muted); font-size: 1.05rem; }
+    .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 12px 22px;
+      border-radius: 14px;
+      border: 1.5px solid var(--border);
+      color: var(--text);
+      background: var(--card);
+    }
+    .btn-primary { background: var(--brand); border-color: var(--brand); color: #FFFFFF; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+    }
+    .card h2 { margin: 0 0 8px; font-size: 1.05rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+    .promise {
+      background: var(--green-tint);
+      border: 1.5px solid #A7F3D0;
+      color: var(--green);
+      border-radius: 18px;
+      padding: 18px 22px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    footer { margin-top: 32px; text-align: center; color: var(--muted); font-size: 0.88rem; }
+    footer a { color: var(--brand); text-decoration: none; margin: 0 10px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="badge">iPhone &amp; iPad · Pre-K – Grade 12</div>
+      <h1>LexiGrade</h1>
+      <p class="lead">
+        American English vocabulary built with active recall and spaced review — designed for K–12 students learning at U.S. grade standards, at home or abroad.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="privacy.html">Privacy Policy</a>
+        <a class="btn" href="support.html">Parent Support &amp; FAQ</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>5,100 Curated Words</h2>
+        <p>14 grade levels from Pre-K through Grade 12, organized into 510 themed units with kid-friendly definitions, 6 varied examples, and natural American English audio.</p>
+      </div>
+      <div class="card">
+        <h2>Science-Backed Mastery</h2>
+        <p>6-step active learning plus 1, 3, 7, and 21-day spaced reviews with unseen sentences and active spelling recall — built to make vocabulary stick long-term.</p>
+      </div>
+      <div class="card">
+        <h2>Free Preview &amp; 7-Day Free Trial</h2>
+        <p>Adaptive Placement Test, Units 1–2 (20 words) of every grade, and permanent spaced reviews are free. LexiGrade Full Access includes a 7-day free trial, Monthly or Yearly plans, Apple Family Sharing, and zero ads.</p>
+      </div>
+    </section>
+
+    <section class="promise">
+      Privacy-First for Families: Zero ads, zero third-party tracking SDKs, nicknames only, and private iCloud sync using your own Apple ID.
+    </section>
+
+    <footer>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>
+      <p>&copy; 2026 LexiGrade. All rights reserved.</p>
+    </footer>
+  </main>
+</body>
+</html>
