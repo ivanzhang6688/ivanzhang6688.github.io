@@ -23,9 +23,21 @@
       color: var(--text);
       line-height: 1.7;
     }
-    .wrap { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
-    .nav { margin-bottom: 20px; font-size: 0.92rem; }
-    .nav a { color: var(--brand); text-decoration: none; font-weight: 600; margin-right: 16px; }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .nav {
+      margin-bottom: 20px;
+      font-size: 0.92rem;
+    }
+    .nav a {
+      color: var(--brand);
+      text-decoration: none;
+      font-weight: 600;
+      margin-right: 16px;
+    }
     article {
       background: var(--card);
       border: 1.5px solid var(--border);
@@ -63,7 +75,7 @@
 
     <article>
       <h1>LexiGrade Privacy Policy</h1>
-      <p class="updated">Effective Date: December 4, 2026</p>
+      <p class="updated">Effective Date: December 6, 2026</p>
 
       <div class="summary">
         <strong>In short:</strong> LexiGrade does <strong>not</strong> collect, sell, share, or transmit personal data to our servers. There are no ads, no third-party analytics or tracking SDKs, and no social features. All learning data stays on your device and, if enabled, in your personal Apple iCloud Private Database.
@@ -74,31 +86,31 @@
         LexiGrade is an American English vocabulary app built for Pre-K through Grade 12 learners, including children under 13. We design the app to meet strict children's privacy principles, including the U.S. Children's Online Privacy Protection Act (COPPA), EU GDPR-K, and the UK Age Appropriate Design Code:
       </p>
       <ul>
-        <li>We do <strong>not</strong> collect real names, email addresses, photos, precise location, contacts, microphone recordings, or advertising identifiers.</li>
+        <li>We do <strong>not</strong> collect real names, email addresses, birthdays, photos, precise location, contacts, microphone recordings, or advertising identifiers.</li>
         <li>Learner profiles store only a parent- or child-chosen <strong>nickname</strong>, an emoji avatar, a grade level, and vocabulary review progress.</li>
-        <li>Subscriptions, purchase restoration, external web links, and family data controls are protected behind an adult arithmetic <strong>Parental Gate</strong>.</li>
+        <li>Purchases, purchase restoration, child profile management, external web links, study log export, and the Parent Dashboard are protected behind an independent 4-digit <strong>Parent PIN</strong> (stored as a salted hash in your device Keychain, with optional Face ID / Touch ID). First-time Guest PIN setup confirms adult status via an ephemeral on-device 4-digit birth-year check that is never stored or transmitted; optional Sign in with Apple stores only Apple's app-scoped user identifier locally for PIN recovery without requesting your name or email.</li>
       </ul>
 
       <h2>2. Data Stored on Your Device</h2>
       <p>To deliver active recall and spaced-repetition learning offline, LexiGrade stores the following data locally on your device:</p>
       <ul>
         <li><strong>Learner Profiles &amp; Vocabulary Progress:</strong> Nickname, emoji avatar, selected grade, adaptive placement result, word review stages, and next review dates.</li>
-        <li><strong>App Preferences:</strong> Daily reminder time, dyslexia-friendly reading preference, language preference, scene preference, and media pack download status (stored in standard on-device <code>UserDefaults</code>).</li>
-        <li><strong>Optional Anonymous Study Log:</strong> When enabled in Settings, LexiGrade saves an on-device log of quiz events (word ID, question type, correctness, response duration, and days since first learned) so parents can review or manually export progress as JSON/CSV via the iOS share sheet. This log never contains names, nicknames, emails, or device identifiers, and can be disabled or cleared at any time.</li>
+        <li><strong>App Preferences:</strong> Interface language, visual theme, daily reminder time, dyslexia-friendly reading preference, and media pack download status (stored in standard on-device <code>UserDefaults</code>).</li>
+        <li><strong>Local Anonymous Study Log:</strong> Enabled by default and stored exclusively on your device (never uploaded to our servers), LexiGrade records a local log of quiz events (word ID, question type, correctness, response duration, and days since first learned) so parents can review learning effectiveness or manually export progress as JSON/CSV via the iOS share sheet. This log never contains names, nicknames, emails, or device identifiers, and parents can turn it off, export it, or clear it at any time behind the Parent PIN in <strong>Settings &amp; About</strong>.</li>
       </ul>
 
       <h2>3. Private iCloud Sync (Optional)</h2>
       <p>
-        When Full Access is active and iCloud Sync is turned on, LexiGrade syncs learner profiles and vocabulary progress across your family's iPhone and iPad using <strong>Apple CloudKit Private Database</strong> tied directly to your personal Apple ID.
+        When Full Access is unlocked and iCloud Sync is turned on, LexiGrade syncs learner profiles and vocabulary progress across your family's iPhone and iPad using <strong>Apple CloudKit Private Database</strong> tied directly to your personal Apple ID.
       </p>
       <ul>
         <li>We do not operate our own user-account servers and cannot read, access, or export data stored in your private iCloud container.</li>
         <li>For users in mainland China, Apple iCloud services are operated by Guizhou-Cloud Big Data (GCBD) in accordance with Apple's iCloud Terms and Conditions.</li>
       </ul>
 
-      <h2>4. Subscriptions, Billing &amp; Family Sharing</h2>
+      <h2>4. Subscriptions &amp; Family Sharing</h2>
       <p>
-        LexiGrade offers a free preview and optional auto-renewable subscriptions (<strong>LexiGrade Full Access</strong> — Monthly or Yearly, with a 7-day free trial and Apple Family Sharing). All billing, trials, renewals, cancellations, refunds, and Family Sharing verification are processed exclusively by Apple through StoreKit 2. We never receive your payment card details or Apple ID billing information. You can manage or cancel anytime in your Apple Account Settings.
+        LexiGrade offers a free preview (Placement Test, Units 1–2 per grade, and permanent spaced review of learned words) and optional auto-renewable Yearly or Monthly <strong>LexiGrade Full Access</strong> subscriptions (including a 7-day free trial for eligible new subscribers and Apple Family Sharing). All billing, trial eligibility, renewals, cancellations, refunds, and Family Sharing verification are processed exclusively by Apple through StoreKit 2. We never receive your payment card details or Apple ID billing information. You can manage or cancel anytime in your Apple Account Settings.
       </p>
       <p>
         Standard Apple Terms of Use (EULA): <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a>.
@@ -110,11 +122,13 @@
       </p>
 
       <h2>6. Deleting Your Data</h2>
-      <p>Parents have complete control over all app data at any time:</p>
+      <p>
+        Parents have complete control over all app data at any time:
+      </p>
       <ul>
-        <li>Open <strong>Settings &amp; About → Parent Dashboard</strong> (behind the Parental Gate) and tap <strong>Delete All App Data</strong> to permanently erase all local learner profiles, vocabulary progress, study logs, reminders, and preferences.</li>
-        <li>To remove synced iCloud data, manage your iCloud storage in iOS <strong>Settings → [Your Name] → iCloud</strong>.</li>
-        <li>Deleting app data does not cancel an active Apple subscription; manage subscriptions in Apple Account Settings.</li>
+        <li>Open <strong>Settings &amp; About → Parent Dashboard</strong> (behind the Parent PIN) and tap <strong>Delete All App Data</strong> to permanently erase all local learner profiles, backups, vocabulary progress, placement history, local study logs, daily reminders, study and accessibility settings, Parent PIN, local Sign in with Apple link, and your synced LexiGrade iCloud zone. Non-personal local display preferences (such as interface language and visual theme) may remain on the device.</li>
+        <li>If your device is offline or iCloud is unavailable when deleting, LexiGrade saves a pending deletion request locally and automatically completes iCloud zone deletion the next time the app opens online; you can also retry cloud deletion in <strong>Parent Dashboard</strong> or manage iCloud storage directly in iOS <strong>Settings → [Your Name] → iCloud</strong>.</li>
+        <li>Deleting data never cancels or removes your Apple ID subscription entitlement — you can manage subscriptions in Apple Account Settings or restore Full Access anytime.</li>
       </ul>
 
       <h2>7. Changes to This Policy</h2>
@@ -125,7 +139,7 @@
       <h2>8. Contact Us</h2>
       <p>
         If you are a parent or guardian and have any questions about privacy or your child's data, please visit our <a href="support.html">Support Page</a> or email us directly at
-        <a href="mailto:ivanzhang6688@gmail.com">ivanzhang6688@gmail.com</a>.
+        <a href="mailto:ivanzhang6688@gmail.com">ivanzhang6688@gmail.com</a>. Please never include a child's real name or private personal information in support emails.
       </p>
     </article>
   </main>
