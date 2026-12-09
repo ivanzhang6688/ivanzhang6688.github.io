@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-app-id="6840310207" data-provider-token="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LexiGrade — 对标美国 Pre-K 至 G12 年级标准的全英分级词汇与间隔拼写（iPhone &amp; iPad）</title>
+  <meta name="description" content="专为国际学校（贝赛思/美系课程）、双语转轨、计划赴美及海外华人家庭打造。全英低龄释义、童书插画与配音故事、1/3/7/21天主动拼写间隔复习。零广告、零数据收集、支持 Apple 家人共享。" />
+  <meta property="og:title" content="LexiGrade — 对标美国 Pre-K–G12 年级标准的全英词汇学习" />
+  <meta property="og:description" content="免登录 3 分钟测出孩子词汇量对应美国几年级 + 每年级前 2 单元与配音小故事永久免费。零广告、零追踪、支持家人共享。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ivanzhang6688.github.io/LexiGrade/zh.html" />
+  <meta property="og:image" content="https://ivanzhang6688.github.io/LexiGrade/assets/zh_01_home.jpg" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/app-icon.png" />
+  <!-- Populated automatically by `scripts/upload_appstore_metadata.py --sync-site-app-id <APP_ID>`: -->
+  <meta name="apple-itunes-app" content="app-id=6840310207" />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --card: #FFFFFF;
+      --muted-surface: #F3EFE6;
+      --border: #EAE4D9;
+      --text: #1F2430;
+      --muted: #555C68;
+      --brand: #435EE8;
+      --brand-dark: #2F46BD;
+      --brand-text: #354ED6;
+      --brand-tint: #EEF2FF;
+      --green: #15734B;
+      --green-tint: #ECFDF5;
+      --green-border: #A7F3D0;
+      --amber: #9A5804;
+      --amber-tint: #FFFBEB;
+      --amber-border: #FCD34D;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "SF Pro Rounded", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 20px 20px 72px;
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 4px 20px;
+      flex-wrap: wrap;
+    }
+    .brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 800;
+      font-size: 1.15rem;
+    }
+    .brand-lockup img {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .nav-pill {
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--muted);
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--card);
+    }
+    .nav-pill:hover {
+      border-color: var(--brand);
+      color: var(--brand-text);
+    }
+    .nav-pill.highlight {
+      background: var(--brand-tint);
+      border-color: #C7D2FE;
+      color: var(--brand-text);
+    }
+    .hero {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 28px;
+      padding: 36px 32px;
+      margin-bottom: 24px;
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 28px;
+      align-items: center;
+    }
+    @media (max-width: 820px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 28px 22px;
+        text-align: center;
+      }
+      .hero-actions { justify-content: center !important; }
+      .hero-highlights { justify-content: center !important; }
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--brand-tint);
+      color: var(--brand-text);
+      font-weight: 700;
+      font-size: 0.84rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(1.75rem, 3.3vw, 2.38rem);
+      line-height: 1.24;
+      letter-spacing: -0.01em;
+    }
+    .lead {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 1.03rem;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.98rem;
+      padding: 13px 22px;
+      border-radius: 15px;
+      border: 1.5px solid var(--border);
+      color: var(--text);
+      background: var(--card);
+    }
+    .btn-primary {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #FFFFFF;
+      box-shadow: 0 3px 0 var(--brand-dark);
+    }
+    .btn-secondary {
+      background: var(--muted-surface);
+      border-color: var(--border);
+      color: var(--text);
+    }
+    .hero-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .hero-qr-card {
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: 22px;
+      padding: 20px;
+      text-align: center;
+    }
+    .hero-qr-top {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .hero-qr-top img.ollie {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+    }
+    .hero-qr-box {
+      background: #FFFFFF;
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 10px;
+      width: 148px;
+      height: 148px;
+      margin: 0 auto 10px;
+    }
+    .hero-qr-box img {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .hero-qr-caption {
+      margin: 0;
+      font-size: 0.83rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .promise {
+      background: var(--green-tint);
+      border: 1.5px solid var(--green-border);
+      color: var(--green);
+      border-radius: 20px;
+      padding: 16px 22px;
+      font-weight: 650;
+      font-size: 0.94rem;
+      margin-bottom: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .promise a {
+      color: var(--green);
+      font-weight: 700;
+      text-decoration: underline;
+    }
+    .section-title {
+      margin: 0 0 6px;
+      font-size: 1.42rem;
+    }
+    .section-sub {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    .shots-rail {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+      margin-bottom: 34px;
+    }
+    .shot-card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 12px;
+      text-align: center;
+    }
+    .shot-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      display: block;
+      margin-bottom: 10px;
+    }
+    .shot-card strong {
+      display: block;
+      font-size: 0.94rem;
+      margin-bottom: 3px;
+    }
+    .shot-card span {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    @media (max-width: 600px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+    }
+    .card-tag {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--brand-tint);
+      color: var(--brand-text);
+      margin-bottom: 10px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+      margin-bottom: 32px;
+    }
+    .price-card {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 22px;
+      padding: 24px;
+    }
+    .price-card.featured {
+      border: 2px solid var(--brand);
+      background: linear-gradient(180deg, #F8FAFF 0%, #FFFFFF 45%);
+    }
+    .price-amount {
+      font-size: 1.65rem;
+      font-weight: 800;
+      margin: 6px 0 4px;
+      color: var(--text);
+    }
+    .price-amount small {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .price-list {
+      margin: 14px 0 0;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    .price-list li { margin-bottom: 7px; }
+    .lead-magnet {
+      background: var(--amber-tint);
+      border: 1.5px solid var(--amber-border);
+      border-radius: 22px;
+      padding: 24px 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+    .lead-magnet h3 {
+      margin: 0 0 4px;
+      color: var(--amber);
+      font-size: 1.15rem;
+    }
+    .lead-magnet p {
+      margin: 0;
+      color: var(--text);
+      font-size: 0.93rem;
+      max-width: 580px;
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    footer a {
+      color: var(--brand-text);
+      text-decoration: none;
+      font-weight: 600;
+      margin: 0 10px;
+    }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="topbar">
+      <a class="brand-lockup" href="zh.html">
+        <img src="assets/app-icon.png" alt="LexiGrade 图标" />
+        <span>LexiGrade</span>
+      </a>
+      <nav class="nav-links" aria-label="站点导航">
+        <a class="nav-pill highlight" href="checklist.html?lang=zh">📋 免费打印：Pre-K–G12 词汇自测表</a>
+        <a class="nav-pill" href="support.html">家长支持 FAQ</a>
+        <a class="nav-pill" href="index.html" lang="en">English</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="badge">iPhone &amp; iPad · Pre-K 至 G12 全 14 年级 · 5,100 核心美式词汇</div>
+        <h1>不靠“英译中”死记硬背，让孩子一个月后依然拼得出。</h1>
+        <p class="lead">
+          专为<strong>国际学校（如贝赛思 BASIS / 美系课程）、双语转轨、计划赴美求学与海外华人家庭</strong>打造。所有词义采用低一年级的纯英文简单句 + 童书级插画与美式播音解释，配合 1/3/7/21 天间隔拼写复习，真正建立母语级英语词汇底座。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary js-appstore-link" data-default-ct="site_zh_hero" href="https://apps.apple.com/app/lexigrade-k-12-vocabulary/id6840310207">
+            <svg width="18" height="22" viewBox="0 0 170 170" fill="currentColor" aria-hidden="true"><path d="M150.37 130.25c-2.45 5.66-5.35 10.87-8.71 15.66-4.58 6.53-8.33 11.05-11.22 13.56-4.48 4.12-9.28 6.23-14.42 6.35-3.69 0-8.14-1.05-13.32-3.18-5.19-2.12-9.97-3.17-14.34-3.17-4.58 0-9.49 1.05-14.75 3.17-5.26 2.13-9.5 3.24-12.74 3.35-4.35.13-9.13-1.9-14.34-6.08-3.69-3.03-7.61-7.82-11.77-14.37-5.14-8.08-9.36-17.44-12.65-28.08-3.29-10.64-4.94-20.53-4.94-29.66 0-10.97 2.75-20.22 8.24-27.75 5.5-7.53 12.45-11.41 20.86-11.64 4.14 0 9.04 1.32 14.71 3.95 5.66 2.63 9.31 3.99 10.94 4.08 1.22 0 5.19-1.58 11.91-4.73 6.72-3.15 12.39-4.48 17-3.99 12.63 1.02 22.13 6 28.5 14.95-11.33 6.87-16.88 16.47-16.66 28.79.21 9.61 3.79 17.6 10.74 23.97 4.78 4.42 10.42 7.36 16.92 8.83-1.36 4.15-2.99 8.16-4.88 12.03zM119.22 31.01c0 7.53-2.75 14.56-8.26 21.08-6.64 7.77-14.68 12.26-23.4 11.55-.15-.92-.23-1.9-.23-2.94 0-7.24 3.15-14.99 8.75-21.31 2.8-3.21 6.35-5.88 10.66-8.01 4.3-2.12 8.37-3.3 12.22-3.54.17 1.09.26 2.15.26 3.17z"/></svg>
+            <span>前往 App Store 免费下载</span>
+          </a>
+          <a class="btn btn-secondary" href="checklist.html?lang=zh">打印各年级核心词自测表</a>
+        </div>
+        <div class="hero-highlights">
+          <span>✓ 免登录 3 分钟测出对应美式年级</span>
+          <span>✓ 家长区支持简体/繁体中文一键切换</span>
+          <span>✓ 支持 Apple 家人共享</span>
+        </div>
+      </div>
+
+      <aside class="hero-qr-card" aria-label="手机或 iPad 扫码体验">
+        <div class="hero-qr-top">
+          <img class="ollie" src="assets/ollie.png" alt="小橘狐 Ollie" />
+          <div style="text-align:left;">
+            <strong style="display:block;font-size:0.92rem;">和小橘狐 Ollie 免费测词汇</strong>
+            <span style="font-size:0.78rem;color:var(--muted);">免注册 · 零广告 · 零诱导</span>
+          </div>
+        </div>
+        <div class="hero-qr-box">
+          <img src="assets/qr-zh.svg" alt="用 iPhone 或 iPad 相机扫码打开 LexiGrade" />
+        </div>
+        <p class="hero-qr-caption">用 iPhone 或 iPad 相机对准扫码即可打开</p>
+      </aside>
+    </section>
+
+    <section class="promise">
+      <span>🛡️ <strong>App Store 最高隐私评级「未收集任何数据」</strong> —— 零广告、零第三方追踪 SDK、无需真实姓名邮箱，孩子进度仅加密保存在本机与你自己的个人 iCloud。</span>
+      <a href="privacy.html">查看隐私政策 →</a>
+    </section>
+
+    <section aria-labelledby="preview-heading">
+      <h2 class="section-title" id="preview-heading">LexiGrade 1.1 实机界面预览</h2>
+      <p class="section-sub">每次仅学 5 个新词（6–10 分钟），温和专注不伤眼；家长面板支持中文，学习内容全程纯正美语沉浸。</p>
+      <div class="shots-rail">
+        <div class="shot-card">
+          <img src="assets/zh_02_placement.jpg" alt="14 个年级自适应词汇定级测试截图" loading="lazy" />
+          <strong>1. 自适应词汇定级</strong>
+          <span>按真实词汇水平匹配 Pre-K–G12，不唯年龄</span>
+        </div>
+        <div class="shot-card">
+          <img src="assets/zh_03_teach.jpg" alt="绘本级全英教学卡片截图" loading="lazy" />
+          <strong>2. 全英降维释义 + 插画</strong>
+          <span>只用更低年级熟词解释新词，配常速/慢速美音</span>
+        </div>
+        <div class="shot-card">
+          <img src="assets/zh_04_quiz.jpg" alt="语境填空与主动拼写测试截图" loading="lazy" />
+          <strong>3. 语境填空与主动拼写</strong>
+          <span>易混词对决、词根词族与拼写产出，拒绝假熟</span>
+        </div>
+        <div class="shot-card">
+          <img src="assets/zh_06_parent.jpg" alt="中文家长看板与记忆保持率统计截图" loading="lazy" />
+          <strong>4. 独立密码保护家长看板</strong>
+          <span>直观查看 14 天长期记忆保持率与易错词</span>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="features-heading">
+      <h2 class="section-title" id="features-heading">为什么国际学校与转轨家庭需要它？</h2>
+      <p class="section-sub">解决国内背词工具“中文释义破坏英语语感”、国外工具“枯燥刷卡一周就忘”的两难痛点。</p>
+      <div class="grid-2">
+        <div class="card">
+          <span class="card-tag">纯正英语思维</span>
+          <h3>受控低年级全英释义（≤15 词）</h3>
+          <p>每个单词的释义与 6 条生活化例句均严格只用低于目标年级的熟词编写。即使英语水平低于实际年龄的转轨学生，也能借助绘本插画与自然发音顺畅读懂全英释义。</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">32 天真掌握闭环</span>
+          <h3>1 → 3 → 7 → 21 天未见新句复习</h3>
+          <p>学前热身自动跳过孩子已会的词；每次复习都换用全新例句防止“背答案”。一个词必须连续答对 4 轮间隔复习（含至少 2 次拼写输出）才算真正掌握。</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">v1.1 全新升级</span>
+          <h3>配音单元短文 &amp; 餐桌每日一词小组件</h3>
+          <p>每学完一个单元可读到串联所学新词的真人质感配音小故事；词库内置<strong>双胞胎易混词对决</strong>与<strong>跨年级词根词族</strong>；Ollie 桌面小组件每天给出一道家庭餐桌英文话题。</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">奖励制度 2.0</span>
+          <h3>星光荣誉护照 &amp; 零焦虑家庭心愿</h3>
+          <p>随累计星光解锁小橘狐 Ollie 10 阶绘本画廊与限定头像、18 枚珐琅勋章，以及可高清导出的 <strong>14 年级绘本毕业证书与金印</strong>；每周 4 天温和节律告别断签焦虑，家长可设不扣星光的增量式「家庭心愿约定」。</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="pricing-heading">
+      <h2 class="section-title" id="pricing-heading">透明定价 · 一人订阅全家多娃共享</h2>
+      <p class="section-sub">无需绑定信用卡或注册账号，即可永久免费使用完整定级测试与每年级前 2 个单元。</p>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <span class="card-tag" style="background:var(--green-tint);color:var(--green);">免登录直接可用</span>
+          <h3 style="margin:0;">免费体验版</h3>
+          <div class="price-amount">¥0 <small>永久无时间限制</small></div>
+          <ul class="price-list">
+            <li>完整 14 年级自适应词汇定级测试（Pre-K – G12）</li>
+            <li>任意年级的 <strong>Units 1–2（各 20 词 + 2 篇配音短文）</strong>完整学习</li>
+            <li>所有已学单词的 1/3/7/21 天间隔复习永久免费开放</li>
+            <li>星光荣誉护照、Ollie 绘本画廊、阅读障碍友好排版与桌面小组件</li>
+          </ul>
+        </div>
+        <div class="price-card featured">
+          <span class="card-tag">新用户 7 天免费试用 · Apple 家人共享</span>
+          <h3 style="margin:0;">LexiGrade 全部权限（Full Access）</h3>
+          <div class="price-amount">¥128 <small>/ 年（美区 $19.99/年 · 或月付）</small></div>
+          <ul class="price-list">
+            <li>解锁 Pre-K 至 G12 全部 14 个年级（<strong>5,100 核心词 · 510 主题单元</strong>）</li>
+            <li>不限数量的多孩子独立档案 + 个人 iCloud 跨 iPhone/iPad 同步</li>
+            <li><strong>原生支持 Apple 家人共享</strong> —— 一份订阅最多覆盖全家 6 位成员</li>
+            <li>所有付费入口均受 4 位家长密码保护，随时可在系统设置一键取消</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="lead-magnet">
+      <div>
+        <h3>📋 免费领：美国 Pre-K 至 G12 各年级核心词汇纸质自测表</h3>
+        <p>想在餐桌上先用纸笔给孩子抽测一下？我们从真实分级词库精选了 14 个年级共 140 个代表词，支持直接网页勾选计分或一键打印 A4 PDF。</p>
+      </div>
+      <a class="btn btn-secondary" href="checklist.html?lang=zh" style="background:#FFFFFF;">打开可打印自测表 →</a>
+    </section>
+
+    <footer>
+      <div>
+        <a class="js-appstore-link" data-default-ct="site_zh_footer" href="https://apps.apple.com/app/lexigrade-k-12-vocabulary/id6840310207">App Store 下载</a>
+        <a href="checklist.html?lang=zh">各年级词汇自测表</a>
+        <a href="support.html">家长支持与 FAQ</a>
+        <a href="privacy.html">隐私政策</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">标准使用条款 (EULA)</a>
+        <a href="index.html" lang="en">English Site</a>
+      </div>
+      <p style="margin-top:12px;">&copy; 2026 LexiGrade. 为全球阅读成长中的孩子用心打造。</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var appId = (root.getAttribute("data-app-id") || "").trim();
+      var pt = (root.getAttribute("data-provider-token") || "").trim();
+      var params = new URLSearchParams(window.location.search);
+      var incomingCt = (params.get("ct") || "").replace(/[^a-zA-Z0-9_-]/g, "").slice(0, 40);
+      if (!appId) return;
+      var baseUrl = "https://apps.apple.com/app/lexigrade-k-12-vocabulary/id" + encodeURIComponent(appId);
+      var links = document.querySelectorAll(".js-appstore-link");
+      for (var i = 0; i < links.length; i++) {
+        var ct = incomingCt || links[i].getAttribute("data-default-ct") || "site_zh";
+        var url = pt
+          ? baseUrl + "?pt=" + encodeURIComponent(pt) + "&ct=" + encodeURIComponent(ct) + "&mt=8"
+          : baseUrl;
+        links[i].setAttribute("href", url);
+      }
+    })();
+  </script>
+</body>
+</html>

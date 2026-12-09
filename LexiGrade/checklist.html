@@ -1,0 +1,2031 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en" data-app-id="6840310207" data-provider-token="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Printable K–12 American English Vocabulary Checklist — LexiGrade</title>
+  <meta name="description" content="140 representative words from Pre-K through Grade 12 (10 words per grade) to check your child's U.S. grade vocabulary level at home. Free interactive & printable A4/Letter PDF sheet." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <meta name="apple-itunes-app" content="app-id=6840310207" />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --card: #FFFFFF;
+      --border: #E5DEC9;
+      --text: #1F2430;
+      --muted: #555C68;
+      --brand: #435EE8;
+      --brand-text: #354ED6;
+      --brand-tint: #EEF2FF;
+      --green: #15734B;
+      --green-tint: #ECFDF5;
+      --amber: #9A5804;
+      --amber-tint: #FFFBEB;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "SF Pro Rounded", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    html[data-lang="en"] .i18n-zh { display: none !important; }
+    html[data-lang="zh"] .i18n-en { display: none !important; }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 18px 64px;
+    }
+    .toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 800;
+      font-size: 1.1rem;
+    }
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+    }
+    .toolbar-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #FFFFFF;
+    }
+    .intro-banner {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 22px;
+      padding: 24px;
+      margin-bottom: 20px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items: center;
+    }
+    @media (max-width: 720px) {
+      .intro-banner { grid-template-columns: 1fr; }
+    }
+    .intro-banner h1 {
+      margin: 0 0 8px;
+      font-size: 1.55rem;
+      line-height: 1.25;
+    }
+    .intro-banner p {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    .rubric {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 0.83rem;
+      font-weight: 700;
+    }
+    .rubric span {
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+    .r-easy { background: var(--green-tint); color: var(--green); }
+    .r-sweet { background: var(--brand-tint); color: var(--brand-text); }
+    .r-hard { background: var(--amber-tint); color: var(--amber); }
+    .qr-mini {
+      text-align: center;
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 12px;
+      width: 146px;
+      margin: 0 auto;
+    }
+    .qr-mini img {
+      width: 108px;
+      height: 108px;
+      display: block;
+      margin: 0 auto 6px;
+      background: #FFFFFF;
+      padding: 4px;
+      border-radius: 8px;
+    }
+    .qr-mini small {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--muted);
+      font-weight: 600;
+      line-height: 1.3;
+    }
+    .filter-bar {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .filter-chip {
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+    }
+    .filter-chip.active {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #FFFFFF;
+    }
+    .grade-sheet {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+    .grade-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1.5px solid var(--bg);
+    }
+    .grade-header h2 {
+      margin: 0;
+      font-size: 1.15rem;
+    }
+    .pack-count {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .grade-sub {
+      margin: 2px 0 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .score-pill {
+      font-weight: 800;
+      font-size: 0.88rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--brand-tint);
+      color: var(--brand-text);
+      white-space: nowrap;
+    }
+    .word-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.91rem;
+    }
+    .word-table th {
+      text-align: left;
+      font-size: 0.78rem;
+      color: var(--muted);
+      padding: 4px 8px 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    .word-table td {
+      padding: 6px 8px;
+      border-bottom: 1px dashed #EFECE4;
+      vertical-align: middle;
+    }
+    .word-table tr:last-child td { border-bottom: none; }
+    .col-check { width: 34px; text-align: center; }
+    .col-word { width: 210px; }
+    .word-table input[type="checkbox"] {
+      width: 17px;
+      height: 17px;
+      accent-color: var(--brand);
+      cursor: pointer;
+    }
+    .word-table label { cursor: pointer; display: block; }
+    .pos {
+      display: inline-block;
+      font-size: 0.73rem;
+      color: var(--muted);
+      background: var(--bg);
+      padding: 1px 6px;
+      border-radius: 6px;
+      margin-left: 4px;
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    footer a { color: var(--brand-text); text-decoration: none; font-weight: 600; margin: 0 8px; }
+    @media print {
+      body { background: #FFFFFF; font-size: 10.5pt; }
+      .wrap { max-width: 100%; padding: 0; }
+      .no-print { display: none !important; }
+      .intro-banner { border: 1px solid #CCCCCC; padding: 14px 16px; margin-bottom: 12px; }
+      .grade-sheet { border: 1px solid #CCCCCC; border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; }
+      .word-table td, .word-table th { padding: 4px 6px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="toolbar no-print">
+      <a class="brand" href="index.html" id="home-link">
+        <img src="assets/app-icon.png" alt="LexiGrade" />
+        <span>LexiGrade</span>
+      </a>
+      <div class="toolbar-actions">
+        <button type="button" class="btn" id="toggle-lang-btn">中文 / EN</button>
+        <button type="button" class="btn" id="print-btn">🖨️ <span class="i18n-en">Print / Save PDF</span><span class="i18n-zh">打印 / 导出 PDF</span></button>
+        <a class="btn btn-primary js-appstore-link" data-default-ct="site_checklist" href="https://apps.apple.com/app/lexigrade-k-12-vocabulary/id6840310207">
+          <span class="i18n-en">Take 3-Min Adaptive Test in App →</span>
+          <span class="i18n-zh">打开 App 免费做 3 分钟自适应定级 →</span>
+        </a>
+      </div>
+    </div>
+
+    <header class="intro-banner">
+      <div>
+        <h1>
+          <span class="i18n-en">Pre-K to Grade 12 Core Vocabulary Quick Self-Check</span>
+          <span class="i18n-zh">美国 Pre-K 至 G12 各年级核心词汇快速自测表（140 词）</span>
+        </h1>
+        <p>
+          <span class="i18n-en">Check off each word your child can both <strong>explain in context</strong> and <strong>spell aloud</strong>. Start 1–2 grades below their current school grade. For pinpoint accuracy across all 5,100 words, scan the QR code to take LexiGrade’s free 3-minute adaptive Placement Test on iPhone or iPad.</span>
+          <span class="i18n-zh">请从比孩子当前实际年龄<strong>低 1–2 个年级</strong>开始抽测：如果孩子既能理解右栏英文含义、又能准确读出/拼出该词即可勾选。想在 5,100 词库中获得精确起始年级（免登录、零广告），请用 iPhone / iPad 扫描右侧二维码体验 3 分钟自适应定级测试。</span>
+        </p>
+        <div class="rubric">
+          <span class="r-easy">
+            <span class="i18n-en">8–10 / 10: Ready for next grade ↑</span>
+            <span class="i18n-zh">认识 8–10 词：已掌握，可测高一年级 ↑</span>
+          </span>
+          <span class="r-sweet">
+            <span class="i18n-en">5–7 / 10: Ideal starting grade ★</span>
+            <span class="i18n-zh">认识 5–7 词：黄金起始学习年级 ★</span>
+          </span>
+          <span class="r-hard">
+            <span class="i18n-en">0–4 / 10: Try 1 grade lower ↓</span>
+            <span class="i18n-zh">认识 0–4 词：建议降一个年级打基础 ↓</span>
+          </span>
+        </div>
+      </div>
+      <div class="qr-mini">
+        <img src="assets/qr-checklist.svg" alt="Scan for LexiGrade iOS App" />
+        <small>
+          <span class="i18n-en">Free Adaptive Placement on iPhone &amp; iPad</span>
+          <span class="i18n-zh">扫码在 iPhone / iPad 免费测准确年级</span>
+        </small>
+      </div>
+    </header>
+
+    <div class="filter-bar no-print" role="tablist" aria-label="Grade band filter">
+      <button type="button" class="filter-chip active" data-band="all">
+        <span class="i18n-en">All 14 Grades</span><span class="i18n-zh">全部 14 个年级</span>
+      </button>
+      <button type="button" class="filter-chip" data-band="early">Pre-K – G2</button>
+      <button type="button" class="filter-chip" data-band="elem">Grades 3 – 5</button>
+      <button type="button" class="filter-chip" data-band="middle">Grades 6 – 8</button>
+      <button type="button" class="filter-chip" data-band="high">Grades 9 – 12</button>
+    </div>
+
+    <div id="sheets-container">
+
+      <section class="grade-sheet" id="section-gprek" data-grade-section="gprek">
+        <div class="grade-header">
+          <div>
+            <h2>Pre-K <span class="pack-count">(200 words in LexiGrade)</span></h2>
+            <p class="grade-sub">
+              <span class="i18n-en">Early Listening (Ages 3–5)</span>
+              <span class="i18n-zh">学前启蒙 Pre-K（3–5 岁）</span>
+            </p>
+          </div>
+          <div class="score-pill" id="score-gprek" data-total="10">0 / 10</div>
+        </div>
+        <table class="word-table">
+          <thead>
+            <tr>
+              <th class="col-check">✓</th>
+              <th class="col-word"><span class="i18n-en">Word</span><span class="i18n-zh">单词（能否读准/拼出）</span></th>
+              <th class="col-def"><span class="i18n-en">Kid-Friendly English Meaning</span><span class="i18n-zh">全英低龄释义（遮住左边看孩子能否猜出词）</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="gprek_1" data-grade="gprek" aria-label="kitty" />
+              </td>
+              <td class="col-word">
+                <label for="gprek_1"><strong>kitty</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="gprek_1">A cute little cat that loves to purr and nap.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="gprek_2" data-grade="gprek" aria-label="ladybug" />
+              </td>
+              <td class="col-word">
+                <label for="gprek_2"><strong>ladybug</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="gprek_2">A tiny shiny red bug with cute black dots on its back.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="gprek_3" data-grade="gprek" aria-label="juice" />
+              </td>
+              <td class="col-word">
+                <label for="gprek_3"><strong>juice</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="gprek_3">A sweet tasty drink squeezed fresh from yummy fruits.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="gprek_4" data-grade="gprek" aria-label="hair" />
+              </td>
+              <td class="col-word">
+                <label for="gprek_4"><strong>hair</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="gprek_4">The soft strands that grow on top of your head.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="gprek_5" data-grade="gprek" aria-label="mug" />
+              </td>
+              <td class="col-word">
+                <label for="gprek_5"><strong>mug</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="gprek_5">A sturdy cup with a curved handle made for warm drinks like cocoa.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="gprek_6" data-grade="gprek" aria-label="sunny" />
+              </td>
+              <td class="col-word">
+                <label for="gprek_6"><strong>sunny</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="gprek_6">Full of bright warm sunlight with a clear happy sky.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="gprek_7" data-grade="gprek" aria-label="tulip" />
+              </td>
+              <td class="col-word">
+                <label for="gprek_7"><strong>tulip</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="gprek_7">A bright cup-shaped spring flower growing tall on a smooth green stem.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="gprek_8" data-grade="gprek" aria-label="circle" />
+              </td>
+              <td class="col-word">
+                <label for="gprek_8"><strong>circle</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="gprek_8">A smooth round shape like a ball, sun, or pancake with zero corners.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="gprek_9" data-grade="gprek" aria-label="rinse" />
+              </td>
+              <td class="col-word">
+                <label for="gprek_9"><strong>rinse</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="gprek_9">To wash soap or dirt away cleanly using cool clear running water.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="gprek_10" data-grade="gprek" aria-label="small" />
+              </td>
+              <td class="col-word">
+                <label for="gprek_10"><strong>small</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="gprek_10">Little in size, easy to hold in your hand or tuck in a pocket.</label></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="grade-sheet" id="section-g0" data-grade-section="g0">
+        <div class="grade-header">
+          <div>
+            <h2>Kindergarten <span class="pack-count">(300 words in LexiGrade)</span></h2>
+            <p class="grade-sub">
+              <span class="i18n-en">Kindergarten Foundations (Ages 5–6)</span>
+              <span class="i18n-zh">幼儿园 K（5–6 岁）</span>
+            </p>
+          </div>
+          <div class="score-pill" id="score-g0" data-total="10">0 / 10</div>
+        </div>
+        <table class="word-table">
+          <thead>
+            <tr>
+              <th class="col-check">✓</th>
+              <th class="col-word"><span class="i18n-en">Word</span><span class="i18n-zh">单词（能否读准/拼出）</span></th>
+              <th class="col-def"><span class="i18n-en">Kid-Friendly English Meaning</span><span class="i18n-zh">全英低龄释义（遮住左边看孩子能否猜出词）</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g0_1" data-grade="g0" aria-label="cat" />
+              </td>
+              <td class="col-word">
+                <label for="g0_1"><strong>cat</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g0_1">A small animal with soft fur and a tail.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g0_2" data-grade="g0" aria-label="mom" />
+              </td>
+              <td class="col-word">
+                <label for="g0_2"><strong>mom</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g0_2">A lady in your family who cares for you.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g0_3" data-grade="g0" aria-label="grape" />
+              </td>
+              <td class="col-word">
+                <label for="g0_3"><strong>grape</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g0_3">A small purple or green fruit that grows in groups.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g0_4" data-grade="g0" aria-label="ball" />
+              </td>
+              <td class="col-word">
+                <label for="g0_4"><strong>ball</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g0_4">A round thing you can throw, catch, or kick.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g0_5" data-grade="g0" aria-label="car" />
+              </td>
+              <td class="col-word">
+                <label for="g0_5"><strong>car</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g0_5">A thing with wheels that people use to go places.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g0_6" data-grade="g0" aria-label="wash" />
+              </td>
+              <td class="col-word">
+                <label for="g0_6"><strong>wash</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g0_6">To use water or soap to make something not dirty.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g0_7" data-grade="g0" aria-label="happy" />
+              </td>
+              <td class="col-word">
+                <label for="g0_7"><strong>happy</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g0_7">Feeling good inside because something nice happens.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g0_8" data-grade="g0" aria-label="lunchbox" />
+              </td>
+              <td class="col-word">
+                <label for="g0_8"><strong>lunchbox</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g0_8">A small container used to carry food for eating later.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g0_9" data-grade="g0" aria-label="wiggle" />
+              </td>
+              <td class="col-word">
+                <label for="g0_9"><strong>wiggle</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g0_9">Move back and forth or side to side quickly.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g0_10" data-grade="g0" aria-label="ready" />
+              </td>
+              <td class="col-word">
+                <label for="g0_10"><strong>ready</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g0_10">All set to begin or do something right now.</label></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="grade-sheet" id="section-g1" data-grade-section="g1">
+        <div class="grade-header">
+          <div>
+            <h2>Grade 1 <span class="pack-count">(300 words in LexiGrade)</span></h2>
+            <p class="grade-sub">
+              <span class="i18n-en">Early Readers &amp; Sight Vocab</span>
+              <span class="i18n-zh">美国 1 年级（自然拼读与高频词）</span>
+            </p>
+          </div>
+          <div class="score-pill" id="score-g1" data-total="10">0 / 10</div>
+        </div>
+        <table class="word-table">
+          <thead>
+            <tr>
+              <th class="col-check">✓</th>
+              <th class="col-word"><span class="i18n-en">Word</span><span class="i18n-zh">单词（能否读准/拼出）</span></th>
+              <th class="col-def"><span class="i18n-en">Kid-Friendly English Meaning</span><span class="i18n-zh">全英低龄释义（遮住左边看孩子能否猜出词）</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g1_1" data-grade="g1" aria-label="lion" />
+              </td>
+              <td class="col-word">
+                <label for="g1_1"><strong>lion</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g1_1">A big wild cat with yellow fur and a loud voice.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g1_2" data-grade="g1" aria-label="seed" />
+              </td>
+              <td class="col-word">
+                <label for="g1_2"><strong>seed</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g1_2">A tiny thing from which a new plant can start.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g1_3" data-grade="g1" aria-label="roof" />
+              </td>
+              <td class="col-word">
+                <label for="g1_3"><strong>roof</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g1_3">The top part of a house that keeps rain out.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g1_4" data-grade="g1" aria-label="shovel" />
+              </td>
+              <td class="col-word">
+                <label for="g1_4"><strong>shovel</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g1_4">A tool with a wide part for moving dirt or sand.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g1_5" data-grade="g1" aria-label="build" />
+              </td>
+              <td class="col-word">
+                <label for="g1_5"><strong>build</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g1_5">To make something by putting parts together.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g1_6" data-grade="g1" aria-label="silky" />
+              </td>
+              <td class="col-word">
+                <label for="g1_6"><strong>silky</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g1_6">Very soft and nice to feel with your hand.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g1_7" data-grade="g1" aria-label="castle" />
+              </td>
+              <td class="col-word">
+                <label for="g1_7"><strong>castle</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g1_7">A very large old stone house with towers.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g1_8" data-grade="g1" aria-label="bakery" />
+              </td>
+              <td class="col-word">
+                <label for="g1_8"><strong>bakery</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g1_8">A place where people make and sell fresh bread and treats.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g1_9" data-grade="g1" aria-label="poster" />
+              </td>
+              <td class="col-word">
+                <label for="g1_9"><strong>poster</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g1_9">A big picture or drawing put on a wall for display.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g1_10" data-grade="g1" aria-label="difficult" />
+              </td>
+              <td class="col-word">
+                <label for="g1_10"><strong>difficult</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g1_10">Not easy to do or finish.</label></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="grade-sheet" id="section-g2" data-grade-section="g2">
+        <div class="grade-header">
+          <div>
+            <h2>Grade 2 <span class="pack-count">(300 words in LexiGrade)</span></h2>
+            <p class="grade-sub">
+              <span class="i18n-en">Everyday Story &amp; School Words</span>
+              <span class="i18n-zh">美国 2 年级（日常故事与校园高频词）</span>
+            </p>
+          </div>
+          <div class="score-pill" id="score-g2" data-total="10">0 / 10</div>
+        </div>
+        <table class="word-table">
+          <thead>
+            <tr>
+              <th class="col-check">✓</th>
+              <th class="col-word"><span class="i18n-en">Word</span><span class="i18n-zh">单词（能否读准/拼出）</span></th>
+              <th class="col-def"><span class="i18n-en">Kid-Friendly English Meaning</span><span class="i18n-zh">全英低龄释义（遮住左边看孩子能否猜出词）</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g2_1" data-grade="g2" aria-label="brave" />
+              </td>
+              <td class="col-word">
+                <label for="g2_1"><strong>brave</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g2_1">Ready to do something hard even when you feel scared.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g2_2" data-grade="g2" aria-label="whisper" />
+              </td>
+              <td class="col-word">
+                <label for="g2_2"><strong>whisper</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g2_2">To talk very quietly so only someone close can hear.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g2_3" data-grade="g2" aria-label="habitat" />
+              </td>
+              <td class="col-word">
+                <label for="g2_3"><strong>habitat</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g2_3">The place in nature where an animal or plant lives.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g2_4" data-grade="g2" aria-label="chore" />
+              </td>
+              <td class="col-word">
+                <label for="g2_4"><strong>chore</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g2_4">A small job you do to help at home.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g2_5" data-grade="g2" aria-label="elect" />
+              </td>
+              <td class="col-word">
+                <label for="g2_5"><strong>elect</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g2_5">To pick someone as a leader by voting.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g2_6" data-grade="g2" aria-label="clever" />
+              </td>
+              <td class="col-word">
+                <label for="g2_6"><strong>clever</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g2_6">Good at thinking fast and finding answers in a smart way.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g2_7" data-grade="g2" aria-label="dawn" />
+              </td>
+              <td class="col-word">
+                <label for="g2_7"><strong>dawn</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g2_7">The time early in the morning when the sun first shows.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g2_8" data-grade="g2" aria-label="workshop" />
+              </td>
+              <td class="col-word">
+                <label for="g2_8"><strong>workshop</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g2_8">A place where people make, fix, or build things by hand.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g2_9" data-grade="g2" aria-label="skillet" />
+              </td>
+              <td class="col-word">
+                <label for="g2_9"><strong>skillet</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g2_9">A round, shallow pan with a handle used for cooking food.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g2_10" data-grade="g2" aria-label="helpful" />
+              </td>
+              <td class="col-word">
+                <label for="g2_10"><strong>helpful</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g2_10">Willing to make things easier or better for others.</label></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="grade-sheet" id="section-g3" data-grade-section="g3">
+        <div class="grade-header">
+          <div>
+            <h2>Grade 3 <span class="pack-count">(400 words in LexiGrade)</span></h2>
+            <p class="grade-sub">
+              <span class="i18n-en">Chapter Book Transition</span>
+              <span class="i18n-zh">美国 3 年级（初章书阅读核心词）</span>
+            </p>
+          </div>
+          <div class="score-pill" id="score-g3" data-total="10">0 / 10</div>
+        </div>
+        <table class="word-table">
+          <thead>
+            <tr>
+              <th class="col-check">✓</th>
+              <th class="col-word"><span class="i18n-en">Word</span><span class="i18n-zh">单词（能否读准/拼出）</span></th>
+              <th class="col-def"><span class="i18n-en">Kid-Friendly English Meaning</span><span class="i18n-zh">全英低龄释义（遮住左边看孩子能否猜出词）</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g3_1" data-grade="g3" aria-label="anxious" />
+              </td>
+              <td class="col-word">
+                <label for="g3_1"><strong>anxious</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g3_1">Feeling worried or nervous about something that could happen soon.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g3_2" data-grade="g3" aria-label="humid" />
+              </td>
+              <td class="col-word">
+                <label for="g3_2"><strong>humid</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g3_2">Warm and heavy with lots of wet air all around.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g3_3" data-grade="g3" aria-label="soar" />
+              </td>
+              <td class="col-word">
+                <label for="g3_3"><strong>soar</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g3_3">To fly high through the air without working hard.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g3_4" data-grade="g3" aria-label="expedition" />
+              </td>
+              <td class="col-word">
+                <label for="g3_4"><strong>expedition</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g3_4">A planned group trip to a place that is not close.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g3_5" data-grade="g3" aria-label="stretch" />
+              </td>
+              <td class="col-word">
+                <label for="g3_5"><strong>stretch</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g3_5">To reach your arms or legs out long before moving.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g3_6" data-grade="g3" aria-label="shepherd" />
+              </td>
+              <td class="col-word">
+                <label for="g3_6"><strong>shepherd</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g3_6">A person who takes care of and leads sheep outside.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g3_7" data-grade="g3" aria-label="archer" />
+              </td>
+              <td class="col-word">
+                <label for="g3_7"><strong>archer</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g3_7">A person who uses a bow to hit a mark.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g3_8" data-grade="g3" aria-label="mandate" />
+              </td>
+              <td class="col-word">
+                <label for="g3_8"><strong>mandate</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g3_8">An official rule that people must follow.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g3_9" data-grade="g3" aria-label="literary" />
+              </td>
+              <td class="col-word">
+                <label for="g3_9"><strong>literary</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g3_9">About written works like stories, poems, or books.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g3_10" data-grade="g3" aria-label="browse" />
+              </td>
+              <td class="col-word">
+                <label for="g3_10"><strong>browse</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g3_10">To look around at things without choosing right away.</label></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="grade-sheet" id="section-g4" data-grade-section="g4">
+        <div class="grade-header">
+          <div>
+            <h2>Grade 4 <span class="pack-count">(400 words in LexiGrade)</span></h2>
+            <p class="grade-sub">
+              <span class="i18n-en">Cross-Subject Reading</span>
+              <span class="i18n-zh">美国 4 年级（跨学科阅读理解词汇）</span>
+            </p>
+          </div>
+          <div class="score-pill" id="score-g4" data-total="10">0 / 10</div>
+        </div>
+        <table class="word-table">
+          <thead>
+            <tr>
+              <th class="col-check">✓</th>
+              <th class="col-word"><span class="i18n-en">Word</span><span class="i18n-zh">单词（能否读准/拼出）</span></th>
+              <th class="col-def"><span class="i18n-en">Kid-Friendly English Meaning</span><span class="i18n-zh">全英低龄释义（遮住左边看孩子能否猜出词）</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g4_1" data-grade="g4" aria-label="hesitate" />
+              </td>
+              <td class="col-word">
+                <label for="g4_1"><strong>hesitate</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g4_1">To stop for a short time before doing something.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g4_2" data-grade="g4" aria-label="pulley" />
+              </td>
+              <td class="col-word">
+                <label for="g4_2"><strong>pulley</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g4_2">A round part with a rope that helps lift or move things.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g4_3" data-grade="g4" aria-label="arch" />
+              </td>
+              <td class="col-word">
+                <label for="g4_3"><strong>arch</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g4_3">A curved shape made of stone or brick over an open space.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g4_4" data-grade="g4" aria-label="debate" />
+              </td>
+              <td class="col-word">
+                <label for="g4_4"><strong>debate</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g4_4">A talk where two sides share different ideas with each other.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g4_5" data-grade="g4" aria-label="maneuver" />
+              </td>
+              <td class="col-word">
+                <label for="g4_5"><strong>maneuver</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g4_5">To move carefully through a small or tricky space.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g4_6" data-grade="g4" aria-label="fungi" />
+              </td>
+              <td class="col-word">
+                <label for="g4_6"><strong>fungi</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g4_6">Living things that help break down old plants and animals.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g4_7" data-grade="g4" aria-label="mercury" />
+              </td>
+              <td class="col-word">
+                <label for="g4_7"><strong>mercury</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g4_7">The smallest planet closest to the Sun.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g4_8" data-grade="g4" aria-label="injection" />
+              </td>
+              <td class="col-word">
+                <label for="g4_8"><strong>injection</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g4_8">The act of putting liquid into something with a needle or tool.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g4_9" data-grade="g4" aria-label="rebound" />
+              </td>
+              <td class="col-word">
+                <label for="g4_9"><strong>rebound</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g4_9">To bounce back after hitting something, like a ball.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g4_10" data-grade="g4" aria-label="poised" />
+              </td>
+              <td class="col-word">
+                <label for="g4_10"><strong>poised</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g4_10">Calm and ready to act at any moment.</label></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="grade-sheet" id="section-g5" data-grade-section="g5">
+        <div class="grade-header">
+          <div>
+            <h2>Grade 5 <span class="pack-count">(400 words in LexiGrade)</span></h2>
+            <p class="grade-sub">
+              <span class="i18n-en">Upper Elementary Academic</span>
+              <span class="i18n-zh">美国 5 年级（高小学术与抽象词）</span>
+            </p>
+          </div>
+          <div class="score-pill" id="score-g5" data-total="10">0 / 10</div>
+        </div>
+        <table class="word-table">
+          <thead>
+            <tr>
+              <th class="col-check">✓</th>
+              <th class="col-word"><span class="i18n-en">Word</span><span class="i18n-zh">单词（能否读准/拼出）</span></th>
+              <th class="col-def"><span class="i18n-en">Kid-Friendly English Meaning</span><span class="i18n-zh">全英低龄释义（遮住左边看孩子能否猜出词）</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g5_1" data-grade="g5" aria-label="scrutinize" />
+              </td>
+              <td class="col-word">
+                <label for="g5_1"><strong>scrutinize</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g5_1">To look at every detail very carefully and closely.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g5_2" data-grade="g5" aria-label="tectonic" />
+              </td>
+              <td class="col-word">
+                <label for="g5_2"><strong>tectonic</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g5_2">Related to the giant moving plates that shape the Earth.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g5_3" data-grade="g5" aria-label="facade" />
+              </td>
+              <td class="col-word">
+                <label for="g5_3"><strong>facade</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g5_3">The fancy front part of a building that faces the street.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g5_4" data-grade="g5" aria-label="rhetoric" />
+              </td>
+              <td class="col-word">
+                <label for="g5_4"><strong>rhetoric</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g5_4">The skill of using words to make strong speeches or writing.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g5_5" data-grade="g5" aria-label="traverse" />
+              </td>
+              <td class="col-word">
+                <label for="g5_5"><strong>traverse</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g5_5">To travel all the way across a wide or hard area.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g5_6" data-grade="g5" aria-label="gastric" />
+              </td>
+              <td class="col-word">
+                <label for="g5_6"><strong>gastric</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g5_6">Related to the stomach.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g5_7" data-grade="g5" aria-label="manufacturer" />
+              </td>
+              <td class="col-word">
+                <label for="g5_7"><strong>manufacturer</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g5_7">A person or company that makes many things in a factory.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g5_8" data-grade="g5" aria-label="instrumental" />
+              </td>
+              <td class="col-word">
+                <label for="g5_8"><strong>instrumental</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g5_8">Very important in helping something happen or succeed.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g5_9" data-grade="g5" aria-label="pinpoint" />
+              </td>
+              <td class="col-word">
+                <label for="g5_9"><strong>pinpoint</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g5_9">To find or show the exact spot where something is.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g5_10" data-grade="g5" aria-label="honorable" />
+              </td>
+              <td class="col-word">
+                <label for="g5_10"><strong>honorable</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g5_10">Always doing what is right and fair, even when hard.</label></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="grade-sheet" id="section-g6" data-grade-section="g6">
+        <div class="grade-header">
+          <div>
+            <h2>Grade 6 <span class="pack-count">(400 words in LexiGrade)</span></h2>
+            <p class="grade-sub">
+              <span class="i18n-en">Middle School Launch</span>
+              <span class="i18n-zh">美国 6 年级（初中学科核心词）</span>
+            </p>
+          </div>
+          <div class="score-pill" id="score-g6" data-total="10">0 / 10</div>
+        </div>
+        <table class="word-table">
+          <thead>
+            <tr>
+              <th class="col-check">✓</th>
+              <th class="col-word"><span class="i18n-en">Word</span><span class="i18n-zh">单词（能否读准/拼出）</span></th>
+              <th class="col-def"><span class="i18n-en">Kid-Friendly English Meaning</span><span class="i18n-zh">全英低龄释义（遮住左边看孩子能否猜出词）</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g6_1" data-grade="g6" aria-label="stoic" />
+              </td>
+              <td class="col-word">
+                <label for="g6_1"><strong>stoic</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g6_1">Staying calm and strong during hard times without showing worry.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g6_2" data-grade="g6" aria-label="basin" />
+              </td>
+              <td class="col-word">
+                <label for="g6_2"><strong>basin</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g6_2">A wide low area in the ground that holds water.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g6_3" data-grade="g6" aria-label="abbey" />
+              </td>
+              <td class="col-word">
+                <label for="g6_3"><strong>abbey</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g6_3">A large old building where monks or nuns live and pray.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g6_4" data-grade="g6" aria-label="tailor" />
+              </td>
+              <td class="col-word">
+                <label for="g6_4"><strong>tailor</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g6_4">A person who makes and fixes clothes to fit people well.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g6_5" data-grade="g6" aria-label="premise" />
+              </td>
+              <td class="col-word">
+                <label for="g6_5"><strong>premise</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g6_5">A basic idea or belief that supports a larger thought.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g6_6" data-grade="g6" aria-label="metabolic" />
+              </td>
+              <td class="col-word">
+                <label for="g6_6"><strong>metabolic</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g6_6">Describes the body’s chemical actions that help living things stay alive.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g6_7" data-grade="g6" aria-label="pliers" />
+              </td>
+              <td class="col-word">
+                <label for="g6_7"><strong>pliers</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g6_7">A hand tool used to hold, bend, or cut things.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g6_8" data-grade="g6" aria-label="etiquette" />
+              </td>
+              <td class="col-word">
+                <label for="g6_8"><strong>etiquette</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g6_8">Rules for being polite and showing good manners in groups.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g6_9" data-grade="g6" aria-label="bungalow" />
+              </td>
+              <td class="col-word">
+                <label for="g6_9"><strong>bungalow</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g6_9">A small house with one floor, often with a wide porch.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g6_10" data-grade="g6" aria-label="willful" />
+              </td>
+              <td class="col-word">
+                <label for="g6_10"><strong>willful</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g6_10">Always wanting to do things your own way, even when told no.</label></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="grade-sheet" id="section-g7" data-grade-section="g7">
+        <div class="grade-header">
+          <div>
+            <h2>Grade 7 <span class="pack-count">(400 words in LexiGrade)</span></h2>
+            <p class="grade-sub">
+              <span class="i18n-en">Analytical Reading &amp; Writing</span>
+              <span class="i18n-zh">美国 7 年级（分析性阅读与写作词）</span>
+            </p>
+          </div>
+          <div class="score-pill" id="score-g7" data-total="10">0 / 10</div>
+        </div>
+        <table class="word-table">
+          <thead>
+            <tr>
+              <th class="col-check">✓</th>
+              <th class="col-word"><span class="i18n-en">Word</span><span class="i18n-zh">单词（能否读准/拼出）</span></th>
+              <th class="col-def"><span class="i18n-en">Kid-Friendly English Meaning</span><span class="i18n-zh">全英低龄释义（遮住左边看孩子能否猜出词）</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g7_1" data-grade="g7" aria-label="pragmatic" />
+              </td>
+              <td class="col-word">
+                <label for="g7_1"><strong>pragmatic</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g7_1">Focused on finding real answers that actually help solve problems.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g7_2" data-grade="g7" aria-label="steppe" />
+              </td>
+              <td class="col-word">
+                <label for="g7_2"><strong>steppe</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g7_2">A huge dry plain with short grass and almost no trees.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g7_3" data-grade="g7" aria-label="armada" />
+              </td>
+              <td class="col-word">
+                <label for="g7_3"><strong>armada</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g7_3">A huge group of ships traveling together across the ocean.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g7_4" data-grade="g7" aria-label="sonata" />
+              </td>
+              <td class="col-word">
+                <label for="g7_4"><strong>sonata</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g7_4">A long piece of music written for one or two instruments.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g7_5" data-grade="g7" aria-label="cultivate" />
+              </td>
+              <td class="col-word">
+                <label for="g7_5"><strong>cultivate</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g7_5">To care for land and help plants grow strong and healthy.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g7_6" data-grade="g7" aria-label="gaseous" />
+              </td>
+              <td class="col-word">
+                <label for="g7_6"><strong>gaseous</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g7_6">Existing as a gas, not a solid or a liquid.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g7_7" data-grade="g7" aria-label="calculator" />
+              </td>
+              <td class="col-word">
+                <label for="g7_7"><strong>calculator</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g7_7">A small tool that helps you solve math problems quickly.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g7_8" data-grade="g7" aria-label="foreword" />
+              </td>
+              <td class="col-word">
+                <label for="g7_8"><strong>foreword</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g7_8">A short introduction placed at the start of a book.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g7_9" data-grade="g7" aria-label="posit" />
+              </td>
+              <td class="col-word">
+                <label for="g7_9"><strong>posit</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g7_9">To suggest an idea or theory for others to think about.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g7_10" data-grade="g7" aria-label="compassionate" />
+              </td>
+              <td class="col-word">
+                <label for="g7_10"><strong>compassionate</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g7_10">Showing deep care and kindness for people who are hurting.</label></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="grade-sheet" id="section-g8" data-grade-section="g8">
+        <div class="grade-header">
+          <div>
+            <h2>Grade 8 <span class="pack-count">(400 words in LexiGrade)</span></h2>
+            <p class="grade-sub">
+              <span class="i18n-en">Pre-High School &amp; SSAT Core</span>
+              <span class="i18n-zh">美国 8 年级（准高中 / SSAT 核心词）</span>
+            </p>
+          </div>
+          <div class="score-pill" id="score-g8" data-total="10">0 / 10</div>
+        </div>
+        <table class="word-table">
+          <thead>
+            <tr>
+              <th class="col-check">✓</th>
+              <th class="col-word"><span class="i18n-en">Word</span><span class="i18n-zh">单词（能否读准/拼出）</span></th>
+              <th class="col-def"><span class="i18n-en">Kid-Friendly English Meaning</span><span class="i18n-zh">全英低龄释义（遮住左边看孩子能否猜出词）</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g8_1" data-grade="g8" aria-label="pithy" />
+              </td>
+              <td class="col-word">
+                <label for="g8_1"><strong>pithy</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g8_1">Short but full of meaning and easy to remember.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g8_2" data-grade="g8" aria-label="subterranean" />
+              </td>
+              <td class="col-word">
+                <label for="g8_2"><strong>subterranean</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g8_2">Hidden deep under the ground, far below the surface.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g8_3" data-grade="g8" aria-label="calligraphy" />
+              </td>
+              <td class="col-word">
+                <label for="g8_3"><strong>calligraphy</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g8_3">The art of making beautiful letters by hand with flowing lines.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g8_4" data-grade="g8" aria-label="postulate" />
+              </td>
+              <td class="col-word">
+                <label for="g8_4"><strong>postulate</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g8_4">A basic rule accepted as true to start logical thinking.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g8_5" data-grade="g8" aria-label="ephemeral" />
+              </td>
+              <td class="col-word">
+                <label for="g8_5"><strong>ephemeral</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g8_5">Lasting for only a very short time before disappearing.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g8_6" data-grade="g8" aria-label="rotational" />
+              </td>
+              <td class="col-word">
+                <label for="g8_6"><strong>rotational</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g8_6">Describes something that is turning or spinning around a center.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g8_7" data-grade="g8" aria-label="internment" />
+              </td>
+              <td class="col-word">
+                <label for="g8_7"><strong>internment</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g8_7">The act of keeping people in a place, not letting them leave.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g8_8" data-grade="g8" aria-label="reverie" />
+              </td>
+              <td class="col-word">
+                <label for="g8_8"><strong>reverie</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g8_8">A pleasant state of daydreaming or thinking about nice things.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g8_9" data-grade="g8" aria-label="regress" />
+              </td>
+              <td class="col-word">
+                <label for="g8_9"><strong>regress</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g8_9">To go back to an earlier or less advanced state.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g8_10" data-grade="g8" aria-label="instinctive" />
+              </td>
+              <td class="col-word">
+                <label for="g8_10"><strong>instinctive</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g8_10">Done without thinking or planning, like a natural reaction.</label></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="grade-sheet" id="section-g9" data-grade-section="g9">
+        <div class="grade-header">
+          <div>
+            <h2>Grade 9 <span class="pack-count">(400 words in LexiGrade)</span></h2>
+            <p class="grade-sub">
+              <span class="i18n-en">High School Literature &amp; Science</span>
+              <span class="i18n-zh">美国 9 年级（高中文学与科学论证词）</span>
+            </p>
+          </div>
+          <div class="score-pill" id="score-g9" data-total="10">0 / 10</div>
+        </div>
+        <table class="word-table">
+          <thead>
+            <tr>
+              <th class="col-check">✓</th>
+              <th class="col-word"><span class="i18n-en">Word</span><span class="i18n-zh">单词（能否读准/拼出）</span></th>
+              <th class="col-def"><span class="i18n-en">Kid-Friendly English Meaning</span><span class="i18n-zh">全英低龄释义（遮住左边看孩子能否猜出词）</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g9_1" data-grade="g9" aria-label="contradictory" />
+              </td>
+              <td class="col-word">
+                <label for="g9_1"><strong>contradictory</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g9_1">Showing ideas or actions that cannot both be true together.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g9_2" data-grade="g9" aria-label="molecular" />
+              </td>
+              <td class="col-word">
+                <label for="g9_2"><strong>molecular</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g9_2">About the tiny building blocks that make up all substances.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g9_3" data-grade="g9" aria-label="globalization" />
+              </td>
+              <td class="col-word">
+                <label for="g9_3"><strong>globalization</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g9_3">The process of countries becoming more connected for trade and ideas.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g9_4" data-grade="g9" aria-label="ascent" />
+              </td>
+              <td class="col-word">
+                <label for="g9_4"><strong>ascent</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g9_4">A climb or upward movement to a higher place.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g9_5" data-grade="g9" aria-label="benign" />
+              </td>
+              <td class="col-word">
+                <label for="g9_5"><strong>benign</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g9_5">Gentle and safe, not causing harm or trouble.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g9_6" data-grade="g9" aria-label="anaerobic" />
+              </td>
+              <td class="col-word">
+                <label for="g9_6"><strong>anaerobic</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g9_6">Not needing oxygen to live or occur.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g9_7" data-grade="g9" aria-label="paganism" />
+              </td>
+              <td class="col-word">
+                <label for="g9_7"><strong>paganism</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g9_7">Belief in many gods, often linked to nature and old ways.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g9_8" data-grade="g9" aria-label="stipulate" />
+              </td>
+              <td class="col-word">
+                <label for="g9_8"><strong>stipulate</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g9_8">To clearly state a rule or requirement in an agreement.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g9_9" data-grade="g9" aria-label="empathize" />
+              </td>
+              <td class="col-word">
+                <label for="g9_9"><strong>empathize</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g9_9">To understand and share how someone else feels.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g9_10" data-grade="g9" aria-label="insipid" />
+              </td>
+              <td class="col-word">
+                <label for="g9_10"><strong>insipid</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g9_10">Lacking excitement, flavor, or interest; dull or boring.</label></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="grade-sheet" id="section-g10" data-grade-section="g10">
+        <div class="grade-header">
+          <div>
+            <h2>Grade 10 <span class="pack-count">(400 words in LexiGrade)</span></h2>
+            <p class="grade-sub">
+              <span class="i18n-en">Advanced Rhetoric &amp; Analysis</span>
+              <span class="i18n-zh">美国 10 年级（高阶修辞与非虚构阅读）</span>
+            </p>
+          </div>
+          <div class="score-pill" id="score-g10" data-total="10">0 / 10</div>
+        </div>
+        <table class="word-table">
+          <thead>
+            <tr>
+              <th class="col-check">✓</th>
+              <th class="col-word"><span class="i18n-en">Word</span><span class="i18n-zh">单词（能否读准/拼出）</span></th>
+              <th class="col-def"><span class="i18n-en">Kid-Friendly English Meaning</span><span class="i18n-zh">全英低龄释义（遮住左边看孩子能否猜出词）</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g10_1" data-grade="g10" aria-label="alleviate" />
+              </td>
+              <td class="col-word">
+                <label for="g10_1"><strong>alleviate</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g10_1">To make pain, trouble, or worry feel less strong.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g10_2" data-grade="g10" aria-label="thermodynamic" />
+              </td>
+              <td class="col-word">
+                <label for="g10_2"><strong>thermodynamic</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g10_2">Related to heat, energy, and how they change.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g10_3" data-grade="g10" aria-label="epistemology" />
+              </td>
+              <td class="col-word">
+                <label for="g10_3"><strong>epistemology</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g10_3">The study of how people know and understand things.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g10_4" data-grade="g10" aria-label="impressionism" />
+              </td>
+              <td class="col-word">
+                <label for="g10_4"><strong>impressionism</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g10_4">A painting style showing light, color, and movement in a scene.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g10_5" data-grade="g10" aria-label="astral" />
+              </td>
+              <td class="col-word">
+                <label for="g10_5"><strong>astral</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g10_5">Connected to stars or outer space in some way.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g10_6" data-grade="g10" aria-label="anabolic" />
+              </td>
+              <td class="col-word">
+                <label for="g10_6"><strong>anabolic</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g10_6">Describes building larger molecules from smaller ones in living things.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g10_7" data-grade="g10" aria-label="colonist" />
+              </td>
+              <td class="col-word">
+                <label for="g10_7"><strong>colonist</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g10_7">A person who moves to live in a new land ruled by another country.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g10_8" data-grade="g10" aria-label="fallacious" />
+              </td>
+              <td class="col-word">
+                <label for="g10_8"><strong>fallacious</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g10_8">Based on a wrong idea or incorrect thinking.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g10_9" data-grade="g10" aria-label="delineate" />
+              </td>
+              <td class="col-word">
+                <label for="g10_9"><strong>delineate</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g10_9">To describe or outline something clearly and with many details.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g10_10" data-grade="g10" aria-label="winnable" />
+              </td>
+              <td class="col-word">
+                <label for="g10_10"><strong>winnable</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g10_10">Able to be won or achieved by someone.</label></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="grade-sheet" id="section-g11" data-grade-section="g11">
+        <div class="grade-header">
+          <div>
+            <h2>Grade 11 <span class="pack-count">(400 words in LexiGrade)</span></h2>
+            <p class="grade-sub">
+              <span class="i18n-en">College-Prep &amp; SAT Precision</span>
+              <span class="i18n-zh">美国 11 年级（大学预备 / SAT 精准词汇）</span>
+            </p>
+          </div>
+          <div class="score-pill" id="score-g11" data-total="10">0 / 10</div>
+        </div>
+        <table class="word-table">
+          <thead>
+            <tr>
+              <th class="col-check">✓</th>
+              <th class="col-word"><span class="i18n-en">Word</span><span class="i18n-zh">单词（能否读准/拼出）</span></th>
+              <th class="col-def"><span class="i18n-en">Kid-Friendly English Meaning</span><span class="i18n-zh">全英低龄释义（遮住左边看孩子能否猜出词）</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g11_1" data-grade="g11" aria-label="quantify" />
+              </td>
+              <td class="col-word">
+                <label for="g11_1"><strong>quantify</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g11_1">To measure or show something as a number or amount.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g11_2" data-grade="g11" aria-label="egalitarian" />
+              </td>
+              <td class="col-word">
+                <label for="g11_2"><strong>egalitarian</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g11_2">Believing everyone should have the same rights and chances.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g11_3" data-grade="g11" aria-label="artistry" />
+              </td>
+              <td class="col-word">
+                <label for="g11_3"><strong>artistry</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g11_3">Great skill and creativity when making something special or nice.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g11_4" data-grade="g11" aria-label="despise" />
+              </td>
+              <td class="col-word">
+                <label for="g11_4"><strong>despise</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g11_4">To feel strong dislike or disrespect toward someone or something.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g11_5" data-grade="g11" aria-label="precipitous" />
+              </td>
+              <td class="col-word">
+                <label for="g11_5"><strong>precipitous</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g11_5">Very steep or sudden, like a sharp drop or incline.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g11_6" data-grade="g11" aria-label="methodological" />
+              </td>
+              <td class="col-word">
+                <label for="g11_6"><strong>methodological</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g11_6">Related to a special way or system for doing things.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g11_7" data-grade="g11" aria-label="capitulation" />
+              </td>
+              <td class="col-word">
+                <label for="g11_7"><strong>capitulation</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g11_7">The act of giving up or surrendering, often after a struggle.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g11_8" data-grade="g11" aria-label="curatorial" />
+              </td>
+              <td class="col-word">
+                <label for="g11_8"><strong>curatorial</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g11_8">Related to taking care of art or museum collections.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g11_9" data-grade="g11" aria-label="resuscitate" />
+              </td>
+              <td class="col-word">
+                <label for="g11_9"><strong>resuscitate</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g11_9">To help someone start breathing or become conscious again.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g11_10" data-grade="g11" aria-label="unsurprising" />
+              </td>
+              <td class="col-word">
+                <label for="g11_10"><strong>unsurprising</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g11_10">Not causing shock or wonder; something that is expected to happen.</label></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="grade-sheet" id="section-g12" data-grade-section="g12">
+        <div class="grade-header">
+          <div>
+            <h2>Grade 12 <span class="pack-count">(400 words in LexiGrade)</span></h2>
+            <p class="grade-sub">
+              <span class="i18n-en">University Seminar Mastery</span>
+              <span class="i18n-zh">美国 12 年级（学术研讨与母语高阶词）</span>
+            </p>
+          </div>
+          <div class="score-pill" id="score-g12" data-total="10">0 / 10</div>
+        </div>
+        <table class="word-table">
+          <thead>
+            <tr>
+              <th class="col-check">✓</th>
+              <th class="col-word"><span class="i18n-en">Word</span><span class="i18n-zh">单词（能否读准/拼出）</span></th>
+              <th class="col-def"><span class="i18n-en">Kid-Friendly English Meaning</span><span class="i18n-zh">全英低龄释义（遮住左边看孩子能否猜出词）</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g12_1" data-grade="g12" aria-label="methodology" />
+              </td>
+              <td class="col-word">
+                <label for="g12_1"><strong>methodology</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g12_1">A system of steps used to study or solve something.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g12_2" data-grade="g12" aria-label="multilateral" />
+              </td>
+              <td class="col-word">
+                <label for="g12_2"><strong>multilateral</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g12_2">Involving more than two countries or groups working together on something.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g12_3" data-grade="g12" aria-label="abstain" />
+              </td>
+              <td class="col-word">
+                <label for="g12_3"><strong>abstain</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g12_3">To choose not to do or take part in something.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g12_4" data-grade="g12" aria-label="indefatigable" />
+              </td>
+              <td class="col-word">
+                <label for="g12_4"><strong>indefatigable</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g12_4">Always full of energy and never seeming to get tired.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g12_5" data-grade="g12" aria-label="cryptographic" />
+              </td>
+              <td class="col-word">
+                <label for="g12_5"><strong>cryptographic</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g12_5">Related to codes and methods used to keep information secret.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g12_6" data-grade="g12" aria-label="epistemic" />
+              </td>
+              <td class="col-word">
+                <label for="g12_6"><strong>epistemic</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g12_6">Connected to how people know or learn about things.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g12_7" data-grade="g12" aria-label="isolationism" />
+              </td>
+              <td class="col-word">
+                <label for="g12_7"><strong>isolationism</strong> <span class="pos">noun</span></label>
+              </td>
+              <td class="col-def"><label for="g12_7">A policy of staying out of other countries’ problems and events.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g12_8" data-grade="g12" aria-label="conceptualize" />
+              </td>
+              <td class="col-word">
+                <label for="g12_8"><strong>conceptualize</strong> <span class="pos">verb</span></label>
+              </td>
+              <td class="col-def"><label for="g12_8">To form a new idea or plan in your mind.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g12_9" data-grade="g12" aria-label="uncompromising" />
+              </td>
+              <td class="col-word">
+                <label for="g12_9"><strong>uncompromising</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g12_9">Not willing to change ideas or allow other choices.</label></td>
+            </tr>
+            <tr>
+              <td class="col-check">
+                <input type="checkbox" id="g12_10" data-grade="g12" aria-label="semiautomatic" />
+              </td>
+              <td class="col-word">
+                <label for="g12_10"><strong>semiautomatic</strong> <span class="pos">adjective</span></label>
+              </td>
+              <td class="col-def"><label for="g12_10">Needing a user to start each action, then working by itself.</label></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+
+    <footer>
+      <p>
+        <strong>LexiGrade: K–12 Vocabulary</strong> · https://ivanzhang6688.github.io/LexiGrade/ ·
+        <span class="i18n-en">Zero Ads · Zero Data Collection · Apple Family Sharing</span>
+        <span class="i18n-zh">零广告 · 零数据收集 · 支持 Apple 家人共享</span>
+      </p>
+      <div class="no-print">
+        <a href="index.html">English Home</a>
+        <a href="zh.html">中文家长版</a>
+        <a href="support.html">Parent Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var params = new URLSearchParams(window.location.search);
+      var initLang = params.get("lang") === "zh" || (navigator.language || "").toLowerCase().indexOf("zh") === 0 ? "zh" : "en";
+      if (params.get("lang") === "en") initLang = "en";
+
+      function applyLang(l) {
+        root.setAttribute("data-lang", l);
+        root.setAttribute("lang", l === "zh" ? "zh-Hans" : "en");
+        var homeLink = document.getElementById("home-link");
+        if (homeLink) homeLink.setAttribute("href", l === "zh" ? "zh.html" : "index.html");
+      }
+      applyLang(initLang);
+
+      document.getElementById("toggle-lang-btn").addEventListener("click", function () {
+        applyLang(root.getAttribute("data-lang") === "zh" ? "en" : "zh");
+      });
+      document.getElementById("print-btn").addEventListener("click", function () {
+        window.print();
+      });
+
+      // Live per-grade tally
+      document.getElementById("sheets-container").addEventListener("change", function (e) {
+        var target = e.target;
+        if (!target || target.tagName !== "INPUT") return;
+        var gid = target.getAttribute("data-grade");
+        if (!gid) return;
+        var boxes = document.querySelectorAll('input[data-grade="' + gid + '"]');
+        var checked = 0;
+        for (var i = 0; i < boxes.length; i++) if (boxes[i].checked) checked++;
+        var pill = document.getElementById("score-" + gid);
+        if (!pill) return;
+        var total = pill.getAttribute("data-total") || "10";
+        pill.textContent = checked + " / " + total;
+        if (checked >= 8) {
+          pill.style.background = "#ECFDF5";
+          pill.style.color = "#15734B";
+        } else if (checked >= 5) {
+          pill.style.background = "#EEF2FF";
+          pill.style.color = "#354ED6";
+        } else {
+          pill.style.background = "#FFFBEB";
+          pill.style.color = "#9A5804";
+        }
+      });
+
+      // Grade band quick filter (for focused printing of 3-4 grades at once!)
+      var bands = {
+        all: null,
+        early: ["gprek", "g0", "g1", "g2"],
+        elem: ["g3", "g4", "g5"],
+        middle: ["g6", "g7", "g8"],
+        high: ["g9", "g10", "g11", "g12"]
+      };
+      var chips = document.querySelectorAll(".filter-chip");
+      for (var c = 0; c < chips.length; c++) {
+        chips[c].addEventListener("click", function () {
+          for (var j = 0; j < chips.length; j++) chips[j].classList.remove("active");
+          this.classList.add("active");
+          var band = this.getAttribute("data-band") || "all";
+          var allowed = bands[band];
+          var secs = document.querySelectorAll("[data-grade-section]");
+          for (var k = 0; k < secs.length; k++) {
+            var id = secs[k].getAttribute("data-grade-section");
+            secs[k].style.display = (!allowed || allowed.indexOf(id) !== -1) ? "" : "none";
+          }
+        });
+      }
+
+      // App Store campaign parameter forwarding when data-app-id and data-provider-token are configured
+      var appId = (root.getAttribute("data-app-id") || "").trim();
+      var pt = (root.getAttribute("data-provider-token") || "").trim();
+      var incomingCt = (params.get("ct") || "").replace(/[^a-zA-Z0-9_-]/g, "").slice(0, 40);
+      if (appId) {
+        var baseUrl = "https://apps.apple.com/app/lexigrade-k-12-vocabulary/id" + encodeURIComponent(appId);
+        var links = document.querySelectorAll(".js-appstore-link");
+        for (var m = 0; m < links.length; m++) {
+          var ct = incomingCt || links[m].getAttribute("data-default-ct") || "site_checklist";
+          var url = pt
+            ? baseUrl + "?pt=" + encodeURIComponent(pt) + "&ct=" + encodeURIComponent(ct) + "&mt=8"
+            : baseUrl;
+          links[m].setAttribute("href", url);
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
